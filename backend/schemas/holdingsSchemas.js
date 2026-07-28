@@ -1,6 +1,6 @@
-const {Schema}=require("express");
+const {Schema}=require("mongoose");
 
-const HoldingSchemas=new Schema({
+const HoldingSchema=new Schema({
     name: String,
     qty: Number,
     avg: Number,
@@ -9,4 +9,4 @@ const HoldingSchemas=new Schema({
     day: String,
 });
 
-module.exports={HoldingSchemas};
+module.exports={HoldingSchema};

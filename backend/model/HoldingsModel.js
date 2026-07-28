@@ -1,7 +1,7 @@
 const {model} = require("mongoose");
 
-const {holdingSchema}=require("../schemas/holdingsSchemas");
+const {HoldingSchema }=require("../schemas/holdingsSchemas");
 
-const HoldingsModel= new model("holding",holdingSchema);
+const HoldingsModel= new model("holding",HoldingSchema);
 
 module.exports={HoldingsModel};

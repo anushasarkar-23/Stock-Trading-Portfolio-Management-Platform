@@ -1,4 +1,4 @@
-const {Schema}=require("express");
+const {Schema}=require("mongoose");
 
 const OrdersSchema=new Schema({
     name: String,

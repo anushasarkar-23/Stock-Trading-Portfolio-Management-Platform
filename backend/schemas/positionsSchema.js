@@ -1,14 +1,14 @@
-const {Schema}=require("express");
+const {Schema}=require("mongoose");
 
-const PositionsSchemas=new Schema({
+const PositionSchema=new Schema({
     product: String,
     name: String,
-    qty: 2,
-    avg: 316.27,
-    price: 312.35,
+    qty: Number,
+    avg: Number,
+    price: Number,
     net: String,
     day: String,
     isLoss: Boolean,
 });
 
-module.exports={PositionsSchemas};
+module.exports={PositionSchema};
